@@ -148,15 +148,6 @@ h1 {
   text-align: right;
 }
 
-.qr {
-  display: block;
-  width: min(100%, 220px);
-  aspect-ratio: 1;
-  margin: 18px auto;
-  border-radius: 16px;
-  object-fit: cover;
-  background: white;
-}
 
 .copy-btn {
   width: 100%;

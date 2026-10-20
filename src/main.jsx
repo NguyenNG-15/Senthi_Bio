@@ -5,16 +5,16 @@ import { FaFacebook } from "react-icons/fa";
 import "./style.css";
 
 const profile = {
-  name: "Tiến Saker",
-  username: "@tien",
+  name: "Sen Thi",
+  username: "@senthi",
   bio: "👇 Link của mình ở đây",
-  avatar: "https://ui-avatars.com/api/?name=Tien+Saker&background=111827&color=fff&size=256",
-  facebook: "https://www.facebook.com/saker.tien.90/",
-  phone: "0984115602",
+  avatar: "https://ui-avatars.com/api/?name=Sen+Thi&background=111827&color=fff&size=256",
+  facebook: "https://www.facebook.com/senthi22.113",
+  phone: "0936516171 ",
   bank: {
-    name: "Tech combank",
-    owner: "Tiến Saker",
-    account: "739499999999",
+    name: "Sacombank",
+    owner: "trinh thanh cong",
+    account: "0936516171 ",
   }
 };
 
@@ -58,7 +58,7 @@ function App() {
                 <div><span>Số tài khoản</span><b>{profile.bank.account}</b></div>
               </div>
 
-              <img className="qr" src={profile.bank.qr} alt="QR ngân hàng" />
+              <img className="qr" src={profile.bank.qr} alt="" />
 
               <button className="copy-btn" onClick={copyAccount}>
                 {copied ? <Check size={18} /> : <Copy size={18} />}
