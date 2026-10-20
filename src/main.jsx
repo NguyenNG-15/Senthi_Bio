@@ -10,7 +10,6 @@ const profile = {
   bio: "👇 Link của mình ở đây",
   avatar: "https://ui-avatars.com/api/?name=Sen+Thi&background=111827&color=fff&size=256",
   facebook: "https://www.facebook.com/senthi22.113",
-  phone: "0936516171 ",
   bank: {
     name: "Sacombank",
     owner: "trinh thanh cong",
@@ -67,10 +66,6 @@ function App() {
             </section>
           )}
 
-          <a className="link phone" href={`tel:${profile.phone}`}>
-            <Phone size={22} />
-            <span>{profile.phone}</span>
-          </a>
         </div>
 
         <footer>© 2026 {profile.name}</footer>
