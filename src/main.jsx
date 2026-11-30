@@ -1,7 +1,7 @@
-import React, { useState } from "react";
+import React from "react";
 import { createRoot } from "react-dom/client";
-import { WalletCards, Copy, Check, Phone } from "lucide-react";
 import { FaFacebook } from "react-icons/fa";
+import { SiZalo } from "react-icons/si";
 import "./style.css";
 
 const profile = {
@@ -10,23 +10,10 @@ const profile = {
   bio: "👇 Link của mình ở đây",
   avatar: "https://ui-avatars.com/api/?name=Sen+Thi&background=111827&color=fff&size=256",
   facebook: "https://www.facebook.com/senthi22.113",
-  bank: {
-    name: "Sacombank",
-    owner: "trinh thanh cong",
-    account: "0936516171 ",
-  }
+  zalo: "0936516171",
 };
 
 function App() {
-  const [copied, setCopied] = useState(false);
-  const [showBank, setShowBank] = useState(false);
-
-  const copyAccount = async () => {
-    await navigator.clipboard.writeText(profile.bank.account);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1800);
-  };
-
   return (
     <main className="page">
       <div className="card">
@@ -43,29 +30,15 @@ function App() {
             <span>Facebook</span>
           </a>
 
-          <button className="link bank" onClick={() => setShowBank(!showBank)}>
-            <WalletCards size={22} />
-            <span>Ngân hàng / Chuyển khoản</span>
-          </button>
-
-          {showBank && (
-            <section className="bank-box">
-              <p className="label">THÔNG TIN NHẬN TIỀN</p>
-              <div className="bank-info">
-                <div><span>Ngân hàng</span><b>{profile.bank.name}</b></div>
-                <div><span>Chủ tài khoản</span><b>{profile.bank.owner}</b></div>
-                <div><span>Số tài khoản</span><b>{profile.bank.account}</b></div>
-              </div>
-
-              <img className="qr" src={profile.bank.qr} alt="" />
-
-              <button className="copy-btn" onClick={copyAccount}>
-                {copied ? <Check size={18} /> : <Copy size={18} />}
-                {copied ? "Đã sao chép" : "Sao chép số tài khoản"}
-              </button>
-            </section>
-          )}
-
+          <a
+            className="link zalo"
+            href={`https://zalo.me/${profile.zalo}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <SiZalo size={26} />
+            <span>{profile.zalo}</span>
+          </a>
         </div>
 
         <footer>© 2026 {profile.name}</footer>
